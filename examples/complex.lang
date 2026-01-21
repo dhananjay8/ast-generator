@@ -1,0 +1,37 @@
+// Complex expressions and nested blocks
+
+let a = 10;
+let b = 20;
+let c = 30;
+
+// Arithmetic expressions
+let sum = a + b + c;
+let product = a * b * c;
+let mixed = (a + b) * c;
+
+// Comparison expressions
+let comparison = a < b;
+let equality = a == 10;
+
+// Nested function calls
+fn outer(x) {
+  fn inner(y) {
+    return x + y;
+  }
+  return inner(x * 2);
+}
+
+// Nested conditionals
+if (a > 5) {
+  if (b > 15) {
+    return a + b;
+  } else {
+    return a - b;
+  }
+} else {
+  return 0;
+}
+
+// String literals
+let greeting = "Hello, World!";
+let name = "AST Generator";
